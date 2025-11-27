@@ -1,0 +1,4 @@
+curl -L \
+  -H "Accept: application/vnd.github+json" \
+  -H "Authorization: Bearer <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>" \
+  https://api.github.com/repos/tur-rgb/workflow
